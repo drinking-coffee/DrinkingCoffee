@@ -1,0 +1,84 @@
+#about img {
+  width: 100%;
+  height: 300px; /* 統一高度 */
+  object-fit: cover; /* 保持比例裁切 */
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  max-width: none !important; /* 覆寫 .img-fluid 的限制 */
+}
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 固定每行 4 個 */
+  gap: 20px;
+  padding: 20px;
+  justify-items: start; /* 卡片靠左排列 */
+}
+
+.product-card {
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: transform 0.3s;
+}
+
+.product-card:hover {
+  transform: scale(1.05);
+}
+
+.product-card img {
+  width: 100% !important;
+  height: 250px !important; /* 你要的高度 */
+  object-fit: cover !important;
+  display: block;
+}
+
+#detail-carousel-inner img {
+  width: 100% !important;
+  height: 400px !important; /* 你要的高度 */
+  object-fit: cover !important;
+}
+
+.product-title {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  opacity: 0;
+  transition: opacity 0.3s;
+  padding: 10px;
+}
+
+.product-card:hover .overlay {
+  opacity: 1;
+}
+.carousel-control-prev,
+.carousel-control-next {
+  background-color: rgba(0, 0, 0, 0.5) !important;
+  border-radius: 10% !important;
+  width: 20px !important;
+  height: 20px !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+}
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: white !important;
+  border-radius: 10% !important;
+  width: 50% !important;
+  height: 50% !important;
+  background-size: 100% 100% !important;
+}
